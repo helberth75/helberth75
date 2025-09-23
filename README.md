@@ -7,7 +7,8 @@
 ---
 
 ### 📱 Escanea mi CV técnico
-![Código QR - LinkedIn](https://github.com/helberth75/mi-primer-repositorio-devops/raw/main/codigo_QR.png?raw=true)
+
+![Código QR - LinkedIn](https://github.com/helberth75/mi-primer-repositorio-devops/raw/main/codigo_QR.png)
 
 ---
 
@@ -16,7 +17,6 @@
 ![Estadísticas generales](https://github-readme-stats.vercel.app/api?username=helberth75&show_icons=true&theme=radical)
 
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=helberth75&layout=compact&theme=radical)
-
 <!--
 **helberth75/helberth75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
