@@ -7,7 +7,7 @@
 ---
 
 ### 📱 Escanea mi CV técnico
-![Código QR - LinkedIn](https://github.com/helberth75/mi-primer-repositorio-devops/blob/main/cv-qr.png?raw=true)
+![Código QR - LinkedIn](https://github.com/helberth75/mi-primer-repositorio-devops/raw/main/codigo_QR.png?raw=true)
 
 ---
 
